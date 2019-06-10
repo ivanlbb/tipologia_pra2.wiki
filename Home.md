@@ -1,7 +1,8 @@
-# Tipología y ciclo de vida de los datos. Aula 2.
-## Practica 2: Limpieza y validación de los datos
-## David Quiles Gómez
-## Iván López-Baltasar Benito
+# Tipología y ciclo de vida de los datos
+## Limpieza y análisis de los datos
+### Practica 2.  
+### David Quiles Gómez
+### Iván López-Baltasar Benito
 
 ### Relación de ficheros del repositorio:
 1. **tipologia-PRA2.Rmd**: Código en R-Studio de la práctica.  
