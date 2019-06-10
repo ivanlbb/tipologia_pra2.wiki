@@ -5,8 +5,8 @@
 
 ### Relación de ficheros del repositorio:
 1. **tipologia-PRA2.Rmd**: Código en R-Studio de la práctica.  
-1. **tipologia-PRA2.pdf**: PDF resultante de la ejecución del código R.  
-1. **winequality-red.csv**: Fichero en formato csv que contiene el dataset de vinos tintos.
-1. **winequality-white.csv**: Fichero en formato csv que contiene el dataset de vinos tintos.
-1. **winequality.names**: Fichero de texto con información de origen del dataset
+1. **tipologia-PRA2.pdf**: PDF de respuestas resultante de la ejecución del código R.  
+1. **datos/winequality-red.csv**: Fichero en formato csv que contiene el dataset de vinos tintos.
+1. **datos/winequality-white.csv**: Fichero en formato csv que contiene el dataset de vinos tintos.
+1. **datos/winequality.names**: Fichero de texto con información de origen del dataset
 
