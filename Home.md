@@ -9,5 +9,5 @@ Iván López-Baltasar Benito
 1. **tipologia-PRA2.pdf**: PDF de respuestas resultante de la ejecución del código R.  
 1. **datos/winequality-red.csv**: Fichero en formato csv que contiene el dataset de vinos tintos.
 1. **datos/winequality-white.csv**: Fichero en formato csv que contiene el dataset de vinos tintos.
-1. **datos/winequality.names**: Fichero de texto con información de origen del dataset
+1. **datos/winequality.names**: Fichero de texto con información de origen del dataset.
 
